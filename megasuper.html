@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>11 «А» — Расписание (1 смена)</title>
+<style>
+  :root {
+    --bg: #14171f;
+    --accent: #e07a5f;
+    --accent-soft: rgba(224, 122, 95, 0.16);
+    --text: #f4f1de;
+    --muted: #8d99ae;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 12px;
+  }
+  .widget {
+    width: 100%;
+    max-width: 440px;
+    background: linear-gradient(145deg, #232938 0%, #181c26 100%);
+    border-radius: 24px;
+    padding: 18px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+    border: 1px solid rgba(255,255,255,0.07);
+  }
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+  }
+  .day-tabs { display: flex; gap: 6px; }
+  .tab {
+    background: rgba(255,255,255,0.06);
+    border: none;
+    color: var(--muted);
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .tab.active { background: var(--accent); color: #fff; }
+  .clock { font-size: 13px; color: var(--muted); font-weight: 600; }
+
+  .main-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 14px;
+    align-items: stretch;
+  }
+  .now-box {
+    background: var(--accent-soft);
+    border: 1px solid rgba(224, 122, 95, 0.35);
+    border-radius: 18px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .badge {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: var(--accent);
+    font-weight: 700;
+  }
+  .current-lesson {
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin: 8px 0;
+  }
+  .time-left {
+    font-size: 12px;
+    color: var(--text);
+    opacity: 0.85;
+  }
+  .list-box {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    
